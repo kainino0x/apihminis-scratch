@@ -1,0 +1,104 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #777;
+  font-family: sans-serif;
+}
+
+.outer {
+  margin: 8px 0;
+  width: 500px;
+  height: 300px;
+  padding: 50px;
+}
+
+#hibiscus {
+  background-image: url("bgtile_hibiscus.png");
+  background-size: 10%;
+  --hibiscus0: #ffa7ac;
+  --hibiscus1: #ff7bac;
+
+  --base: var(--hibiscus1);
+}
+
+#leaf {
+  background-image: url("bg_leaf.png");
+  background-size: 30%;
+  --leaf0: #7de54d;
+  --leaf1: #39b54a;
+  --leaf2: #52bd61;
+
+  --base: var(--leaf2);
+}
+
+#lotus {
+  background-image: url("bg_lotus.png");
+  background-size: 30%;
+  --lotus0: #7bd7ff;
+  --lotus1: #77b60d;
+  --lotus2: #2d6100;
+  --lotus3: #c2557f;
+
+  --base: var(--lotus0);
+}
+
+.outer {
+  --light: oklch(from var(--base) 0.90 0.048 h);
+  --lighter: oklch(from var(--base) 0.93 0.033 h);
+  --lightest: oklch(from var(--base) 0.95 0.023 h);
+  --dark: oklch(from var(--base) 0.30 0.050 h);
+  --colorful1: oklch(from var(--base) 0.60 0.100 h);
+  --colorful2: oklch(from var(--base) 0.70 0.118 h);
+  --colorful3: oklch(from var(--base) 0.75 0.125 h);
+  --colorful4: oklch(from var(--base) 0.80 0.100 h);
+  --colorful5: oklch(from var(--base) 0.85 0.070 h);
+}
+
+.outer strong {
+  color: var(--colorful1);
+}
+
+.inner {
+  padding: 8px;
+  width: 100%;
+  height: 100%;
+  background-color: var(--light);
+  background: linear-gradient(90deg,
+      var(--light)    15%,
+      var(--lighter)  15%, var(--lighter)  25%,
+      var(--lightest) 25%, var(--lightest) 85%,
+      var(--lighter)   85%, var(--lighter)  88%,
+      var(--light) 88%);
+  color: var(--dark);
+  position: relative;
+}
+
+.inner table {
+  border: 6px solid var(--colorful1);
+  border-collapse: collapse;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+
+.inner table td {
+  border: 4px solid var(--colorful3);
+  width: 1.5lh;
+  height: 1.5lh;
+  text-align: center;
+  color: black;
+}
+
+.inner table .block {
+  background: var(--colorful5);
+}
+
+.inner table .block2 {
+  background: var(--colorful4);
+}
+
+.inner table .block3 {
+  background: var(--colorful2);
+}

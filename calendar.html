@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+
+<head>
+  <title></title>
+  <meta name="viewport" content="width=device-width">
+  <style>
+    body {
+      background: black;
+    }
+    #calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      max-width: 1000px;
+      column-gap: 1%;
+      row-gap: 1%;
+    }
+    #calendar > :first-child {
+      grid-column-start: 5;
+    }
+    #calendar > * {
+      box-sizing: border-box;
+      width: 100%;
+      border: 4px solid green;
+      border-radius: 10%;
+      max-height: 100%;
+      aspect-ratio: 1 / 1;
+    }
+
+    @media only screen and (max-width: 600px) {
+      #calendar {
+        display: flex;
+        flex-flow: row wrap;
+      }
+      #calendar > * {
+        flex-basis: 150px;
+        flex-grow: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id=calendar>
+    <img src="bg_lotus.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+    <img src="bg_leaf.png">
+
+    <img src="bg_leaf.png">
+    <img src="bg_hibiscus.png">
+    <img src="bg_hibiscus.png">
+  </div>
+</body>
+
+</html>
